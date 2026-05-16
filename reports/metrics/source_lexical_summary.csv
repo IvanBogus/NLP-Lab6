@@ -1,0 +1,4 @@
+﻿source,source_name,documents,tokens,unique_tokens,ttr,avg_word_length
+pravda,Українська правда,15,247,190,0.7692,7.52
+ukrinform,Укрінформ,15,330,262,0.7939,7.81
+bbc,BBC News Україна,15,359,308,0.8579,7.09

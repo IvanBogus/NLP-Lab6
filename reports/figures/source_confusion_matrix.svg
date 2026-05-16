@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="474" height="400" viewBox="0 0 474 400">
+  <style>
+    .title { font: 700 23px Arial, sans-serif; fill: #111827; }
+    .label { font: 13px Arial, sans-serif; fill: #374151; }
+    .number { font: 700 18px Arial, sans-serif; fill: #111827; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="36" y="38" class="title">Source neural classifier</text>
+  <text x="219.0" y="68" text-anchor="middle" class="label">bbc</text>
+<text x="297.0" y="68" text-anchor="middle" class="label">pravda</text>
+<text x="375.0" y="68" text-anchor="middle" class="label">ukrinform</text>
+  <text x="166" y="131" text-anchor="end" class="label">bbc</text>
+<rect x="180" y="86" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.90)"/>
+<text x="219.0" y="129" text-anchor="middle" class="number">5</text>
+<rect x="258" y="86" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.15)"/>
+<text x="297.0" y="129" text-anchor="middle" class="number">0</text>
+<rect x="336" y="86" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.15)"/>
+<text x="375.0" y="129" text-anchor="middle" class="number">0</text>
+<text x="166" y="209" text-anchor="end" class="label">pravda</text>
+<rect x="180" y="164" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.30)"/>
+<text x="219.0" y="207" text-anchor="middle" class="number">1</text>
+<rect x="258" y="164" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.30)"/>
+<text x="297.0" y="207" text-anchor="middle" class="number">1</text>
+<rect x="336" y="164" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.60)"/>
+<text x="375.0" y="207" text-anchor="middle" class="number">3</text>
+<text x="166" y="287" text-anchor="end" class="label">ukrinform</text>
+<rect x="180" y="242" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.30)"/>
+<text x="219.0" y="285" text-anchor="middle" class="number">1</text>
+<rect x="258" y="242" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.45)"/>
+<text x="297.0" y="285" text-anchor="middle" class="number">2</text>
+<rect x="336" y="242" width="74" height="74" rx="4" fill="rgba(37, 99, 235, 0.45)"/>
+<text x="375.0" y="285" text-anchor="middle" class="number">2</text>
+</svg>

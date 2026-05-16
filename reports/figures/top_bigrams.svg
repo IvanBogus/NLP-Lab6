@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="622" viewBox="0 0 980 622">
+  <style>
+    .title { font: 700 23px Arial, sans-serif; fill: #111827; }
+    .label { font: 14px Arial, sans-serif; fill: #374151; }
+    .value { font: 13px Arial, sans-serif; fill: #4b5563; }
+    .axis { stroke: #d1d5db; stroke-width: 1; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="36" y="38" class="title">Top bigrams</text>
+  <line x1="300" y1="56" x2="300" y2="592" class="axis"/>
+  <text x="286" y="86" text-anchor="end" class="label">повітряну тривогу</text><rect x="300" y="68" width="570" height="20" rx="3" fill="#7c3aed"/><text x="878" y="83" class="value">4</text>
+<text x="286" y="120" text-anchor="end" class="label">мав глобальний</text><rect x="300" y="102" width="427" height="20" rx="3" fill="#7c3aed"/><text x="735" y="117" class="value">3</text>
+<text x="286" y="154" text-anchor="end" class="label">глобальний характер</text><rect x="300" y="136" width="427" height="20" rx="3" fill="#7c3aed"/><text x="735" y="151" class="value">3</text>
+<text x="286" y="188" text-anchor="end" class="label">покровському напрямку</text><rect x="300" y="170" width="427" height="20" rx="3" fill="#7c3aed"/><text x="735" y="185" class="value">3</text>
+<text x="286" y="222" text-anchor="end" class="label">оголошували повітряну</text><rect x="300" y="204" width="427" height="20" rx="3" fill="#7c3aed"/><text x="735" y="219" class="value">3</text>
+<text x="286" y="256" text-anchor="end" class="label">тривогу через</text><rect x="300" y="238" width="427" height="20" rx="3" fill="#7c3aed"/><text x="735" y="253" class="value">3</text>
+<text x="286" y="290" text-anchor="end" class="label">офісу президента</text><rect x="300" y="272" width="427" height="20" rx="3" fill="#7c3aed"/><text x="735" y="287" class="value">3</text>
+<text x="286" y="324" text-anchor="end" class="label">російські окупанти</text><rect x="300" y="306" width="285" height="20" rx="3" fill="#7c3aed"/><text x="593" y="321" class="value">2</text>
+<text x="286" y="358" text-anchor="end" class="label">громадянства рф</text><rect x="300" y="340" width="285" height="20" rx="3" fill="#7c3aed"/><text x="593" y="355" class="value">2</text>
+<text x="286" y="392" text-anchor="end" class="label">рф невизнаному</text><rect x="300" y="374" width="285" height="20" rx="3" fill="#7c3aed"/><text x="593" y="389" class="value">2</text>
+<text x="286" y="426" text-anchor="end" class="label">невизнаному придністров</text><rect x="300" y="408" width="285" height="20" rx="3" fill="#7c3aed"/><text x="593" y="423" class="value">2</text>
+<text x="286" y="460" text-anchor="end" class="label">андрій сибіга</text><rect x="300" y="442" width="285" height="20" rx="3" fill="#7c3aed"/><text x="593" y="457" class="value">2</text>
+<text x="286" y="494" text-anchor="end" class="label">щодо злочину</text><rect x="300" y="476" width="285" height="20" rx="3" fill="#7c3aed"/><text x="593" y="491" class="value">2</text>
+<text x="286" y="528" text-anchor="end" class="label">злочину агресії</text><rect x="300" y="510" width="285" height="20" rx="3" fill="#7c3aed"/><text x="593" y="525" class="value">2</text>
+<text x="286" y="562" text-anchor="end" class="label">ізраїль ліван</text><rect x="300" y="544" width="285" height="20" rx="3" fill="#7c3aed"/><text x="593" y="559" class="value">2</text>
+</svg>
